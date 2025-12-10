@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio — Aldrey</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills and contact info." />
+
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#98a0b3;
+      --accent:#7c3aed;
+      --glass: rgba(255,255,255,0.04);
+      --max-w:1100px;
+      --radius:12px;
+      --gap:18px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#071026 0%, #0b1624 60%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:36px 20px;
+      display:flex;justify-content:center;
+    }
+    .container{
+      width:100%;max-width:var(--max-w);
+    }
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;
+    }
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo .mark{
+      width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#4f46e5);display:grid;place-items:center;font-weight:700;color:white
+    }
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600;font-size:14px}
+    nav a:hover{color:#fff;background:var(--glass)}
+
+    main{display:grid;grid-template-columns:1fr;gap:26px}
+
+    .hero{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      padding:26px;border-radius:var(--radius);backdrop-filter: blur(6px);
+      display:flex;gap:20px;align-items:center;flex-wrap:wrap
+    }
+    .hero .left{flex:1;min-width:240px}
+    .hero h1{margin:0;font-size:28px}
+    .hero p.lead{color:var(--muted);margin-top:10px}
+    .cta{margin-top:14px;display:flex;gap:10px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#4f46e5);color:white}
+    .btn-ghost{border:1px solid rgba(255,255,255,0.06);color:var(--muted);background:transparent}
+
+    .profile-pic{
+      width:140px;height:140px;border-radius:14px;flex-shrink:0;background:linear-gradient(180deg,#0b1220,#071026);display:grid;place-items:center;font-size:18px;border:1px solid rgba(255,255,255,0.04)
+    }
+
+    .cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px 0}
+    .projects{display:grid;gap:18px}
+    .project-item{display:flex;gap:14px;align-items:center}
+    .project-thumb{width:84px;height:56px;border-radius:8px;background:linear-gradient(135deg,#12212f,#072039);display:block}
+    .skills{display:flex;gap:10px;flex-wrap:wrap}
+    .skill{padding:8px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-weight:600;color:var(--muted)}
+
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .cards-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:700px){
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      .cards-grid{grid-template-columns:1fr}
+      .hero{flex-direction:column;align-items:flex-start}
+      .profile-pic{width:110px;height:110px}
+    }
+
+    /* small utility */
+    .muted{color:var(--muted)}
+    .row{display:flex;gap:12px;align-items:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">YN</div>
+        <div>
+          <div style="font-weight:800">Aldrey</div>
+          <div class="muted" style="font-size:13px">Frontend developer • Designer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="left">
+          <h1>Hi, I’m <span style="color:var(--accent)">Aldrey Lamig</span> — I build beautiful, usable websites.</h1>
+          <p class="lead">I specialize in building fast, accessible, and responsive web experiences using HTML, CSS, and JavaScript. I love turning ideas into polished products.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#projects">See my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <div style="margin-top:18px" class="cards-grid">
+            <div class="card">
+              <h3>Experience</h3>
+              <p class="muted">3+ years building websites for startups and agencies.</p>
+            </div>
+            <div class="card">
+              <h3>Availability</h3>
+              <p class="muted">Open to freelance & contract work.</p>
+            </div>
+            <div class="card">
+              <h3>Contact</h3>
+              <p class="muted">youremail@example.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-pic" aria-hidden="true">
+          <!-- Replace with an image: <img src="/path/to/photo.jpg" alt="Your Name" style="width:100%;height:100%;object-fit:cover;border-radius:12px"> -->
+          Photo
+        </div>
+      </section>
+
+      <section class="card" id="about">
+        <h2>About me</h2>
+        <p class="muted">I’m a frontend developer focused on building accessible and performant web apps. I enjoy clean code, simple design systems, and collaborative teams. Outside work I like photography and cycling.</p>
+      </section>
+
+      <section class="card" id="projects">
+        <h2>Selected Projects</h2>
+        <div class="projects" style="margin-top:12px">
+          <div class="project-item">
+            <div class="project-thumb"></div>
+            <div>
+              <div style="font-weight:700">Project Alpha</div>
+              <div class="muted" style="font-size:13px">A responsive marketing site built with vanilla JS and CSS grid.</div>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-thumb"></div>
+            <div>
+              <div style="font-weight:700">Design System</div>
+              <div class="muted" style="font-size:13px">Reusable components and tokens for consistent UI across apps.</div>
+            </div>
+          </div>
+
+          <div class="project-item">
+            <div class="project-thumb"></div>
+            <div>
+              <div style="font-weight:700">E‑commerce UI</div>
+              <div class="muted" style="font-size:13px">Checkout flows and product pages optimized for conversions.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="skills">
+        <h2>Skills</h2>
+        <div class="skills" style="margin-top:12px">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">Responsive Design</span>
+          <span class="skill">Accessibility (a11y)</span>
+          <span class="skill">Git</span>
+        </div>
+      </section>
+
+      <section class="card" id="contact">
+        <h2>Contact</h2>
+        <p class="muted">Interested in working together? Send me an email or reach out on LinkedIn.</p>
+
+        <div style="margin-top:12px" class="row">
+          <a class="btn btn-primary" href="mailto:youremail@example.com">Email me</a>
+          <a class="btn btn-ghost" href="#">Download resume</a>
+        </div>
+      </section>
+
+      <footer>
+        <div>© <span id="year"></span> Aldrey — Built with ❤️ using HTML & CSS</div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    // small niceties
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href');
+        if(id.length>1){
+          e.preventDefault();
+          document.querySelector(id).scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
